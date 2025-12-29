@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Productivity Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>Student Productivity Hub</h1>
+    <p>Manage your study time and tasks</p>
+    <button id="darkModeBtn">Toggle Dark Mode</button>
+  </header>
+
+  <!-- STUDY TIMER -->
+  <section>
+    <h2>Study Timer</h2>
+    <p id="timer">00:00</p>
+    <button id="startBtn">Start</button>
+    <button id="stopBtn">Stop</button>
+  </section>
+
+  <!-- POMODORO MODE -->
+  <section>
+    <h2>Pomodoro Mode 🍅</h2>
+
+    <p id="pomodoroMode">Mode: Focus</p>
+
+    <button id="startPomodoroBtn">Start Pomodoro</button>
+    <button id="stopPomodoroBtn">Stop Pomodoro</button>
+
+    <p>Pomodoros Completed: <span id="pomodoroCount">0</span></p>
+  </section>
+
+  <!-- TASK LIST + HISTORY + GOAL + STATS -->
+  <section>
+    <h2>Task List</h2>
+
+    <input type="text" id="taskInput" placeholder="Enter a task">
+    <br><br>
+    <button id="addTaskBtn">Add Task</button>
+
+    <ul id="taskList"></ul>
+
+    <hr>
+
+    <h2>Study History</h2>
+    <ul id="sessionList"></ul>
+
+    <hr>
+
+    <h2>Daily Study Goal</h2>
+    <input type="number" id="goalInput" placeholder="Enter goal in minutes">
+    <br><br>
+    <button id="saveGoalBtn">Save Goal</button>
+
+    <p id="goalStatus">No goal set</p>
+    <progress id="goalProgress" value="0" max="100"></progress>
+
+    <hr>
+
+    <h2>Study Statistics</h2>
+    <p>Total Study Time: <span id="totalStudyTime">0</span> minutes</p>
+    <button id="clearHistoryBtn">Clear Study History</button>
+  </section>
+
+  <!-- SCRIPT -->
+  <script src="script.js"></script>
+
+</body>
+</html>

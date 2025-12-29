@@ -1,0 +1,82 @@
+/* Reset basic spacing */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f2f4f7;
+  text-align: center;
+}
+
+/* Header styling */
+header {
+  background-color: #4CAF50;
+  color: white;
+  padding: 20px;
+}
+
+/* Section card */
+section {
+  background-color: white;
+  width: 300px;
+  margin: 30px auto;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Timer text */
+#timer {
+  font-size: 32px;
+  margin: 15px 0;
+}
+
+/* Buttons */
+button {
+  padding: 8px 15px;
+  margin: 5px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* Start button */
+#startBtn {
+  background-color: #4CAF50;
+  color: white;
+}
+
+/* Stop button */
+#stopBtn {
+  background-color: #f44336;
+  color: white;
+}
+
+/* Button hover effect */
+button:hover {
+  opacity: 0.9;
+}
+/*===== DARK MODE =====*/
+.dark-mode {
+  background-color:#121212;
+  color:white;
+}
+.dark-mode header {
+  background-color: #1f1f1f;
+}
+.dak-mode section {
+  background-color:#1e1e1e;
+  color: white;
+}
+.dark-mode button {
+  background-color: #333;
+  color: white;
+}
+/* Fix text visibility in dark mode cards */
+.dark-mode section {
+  background-color: #1e1e1e;
+  color : white;
+}
+.dark-mode #timer {
+  color: white;
+}
